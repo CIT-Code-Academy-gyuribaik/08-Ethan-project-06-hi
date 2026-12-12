@@ -1,0 +1,17 @@
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Secrets: never commit these
+.env
+.env.*
+*.pem
+*.key
+
+# Tooling
+node_modules/
+.netlify/
+*.log
